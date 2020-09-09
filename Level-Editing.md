@@ -2,9 +2,9 @@
 - Create a new scene
 - Go to File>Build Settings, and drag in the new scene, note the build index on the right side
 - Remove the MainCamera from the scene
-- Go to Assets/Prefab/PerLevelNecessities
-    - Add the GameManager and PortalBhopPlayer prefabs to the scene
-- In Assets/ScriptableObjects, right click > Create > ScriptableObjects > level
+- Go to `Assets/Prefab/PerLevelNecessities`
+    - Add the `GameManager` and `PortalBhopPlayer` prefabs to the scene
+- In `Assets/ScriptableObjects`, `right click > Create > ScriptableObjects > level`
     - Update the level info scriptableObject created in that folder, leave the `IsPortalLevel` unchecked, fill out the rest of the `Set in Editor` properties, if necessary
     - the `Level Build Index` is the `BuildIndex` from the Build Settings
 - Design the level
