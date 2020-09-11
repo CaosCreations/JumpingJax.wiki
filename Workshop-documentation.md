@@ -8,7 +8,7 @@ Welcome to the workshop map making tutorial for Jumping Jax! In this guide we wi
 
 
 ## Step 2: Making a map
-### Duplicate the starter scene
+### Duplicate the workshop scene
 
 ### Adding checkpoints
 
