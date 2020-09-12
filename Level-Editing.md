@@ -5,8 +5,8 @@
 - Go to `Assets/Prefab/PerLevelNecessities`
     - Add the `GameManager` and `PortalBhopPlayer` prefabs to the scene
 - In `Assets/ScriptableObjects`, `right click > Create > ScriptableObjects > level`
-    - Update the level info scriptableObject created in that folder, leave the `IsPortalLevel` unchecked, fill out the rest of the `Set in Editor` properties, if necessary
     - the `Level Build Index` is the `BuildIndex` from the Build Settings
+    - set up the rest of the `Set in Editor` settings
 - Design the level
 - Go back to the ScriptableObject, and set the `Number of Checkpoints`
     - on each `CheckPoint`, be sure to set its `Level`, this is the checkpoint order, starting from 1
