@@ -24,3 +24,8 @@ Welcome to the workshop map making tutorial for Jumping Jax! In this guide we wi
 ## Step 4: test the map
 ### Subscribe to the map on the workshop
 ### Open the map in game
+
+## Advanced level editing
+This part of the tutorial is for refining the beauty of your newly created levels.
+
+### Lighting
