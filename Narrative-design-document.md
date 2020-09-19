@@ -2,8 +2,16 @@
 
 ## Hop1
 ### Start:
++ Write start location here
 ### End:
++ Write end location here
 ### Collectibles:
++ Write collectibles here
+### Notes:
++ Write notes here
+### References:
++ Drop links of reference images here
+
 ## Hop2
 ## Hop3
 ## Hop4
