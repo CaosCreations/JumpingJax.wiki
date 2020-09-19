@@ -9,9 +9,18 @@ There will be two main styles of progressing through the game:
 + Bunnyhopping (segments with horizontal movement)
 + Portals
 ### 2.2 Gameplay mechanic: Portal:
-Sabien's part
+Portals allow the player to teleport instantly by walking through a portal on one wall, and out the portal placed on another wall
+
+
 #### 2.2.1 Portal technical description: 
-Sabien's part
+Portals have the following properties
+- Portals can only be placed on `Portal Walls`, or more specifically, objects with the Tag `PortalWall` and the Layer `PortalWall`.
+- A player can shoot one portal through another
+- Portal's preserve the player's momentum
+- Portal's can teleport other objects besides the player
+- Players cannot create a portal while inside of another portal
+
+
 ### 2.3 Main objectives
 + The player's main objective is to catch their dog. The dog has access to the game mechanic portals from the beginning, however the player will only able to access them later in the game.
 ### 2.2 Gameplay objectives
