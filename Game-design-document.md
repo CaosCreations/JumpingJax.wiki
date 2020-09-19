@@ -7,7 +7,7 @@ There will be two main styles of progressing through the game:
 + Bunnyhopping (segments with horizontal movement)
 ### 2.1 Gameplay objectives
 1. Progress from checkpoint to checkpoint using the appropriate style.
-2. Collect dogbones that will help you locate your dog.
+2. Collect dogbones that don't really do anything, but they are cool!
 3. Repeat until all 25 levels are complete.
 ## 3. Setting
 The game will be set in the downtown area of a big cyberpunk city. The player will start from his home, then work his way up towards the top of the biggest skyscraper in the city.
