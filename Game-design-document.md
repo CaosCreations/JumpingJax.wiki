@@ -14,6 +14,7 @@ Portals allow the player to teleport instantly by walking through a portal on on
 
 #### 2.2.1 Portal technical description: 
 Portals have the following properties
+- Left click always placed the Blue Portal (unless it is re-bound to a different hotkey). Pink Portal is placed with right click
 - Portals can only be placed on `Portal Walls`, or more specifically, objects with the Tag `PortalWall` and the Layer `PortalWall`.
 - A player can shoot one portal through another
 - Portal's preserve the player's momentum
