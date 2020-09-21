@@ -28,7 +28,7 @@ Define _NEWLINE as < br >
 ### Collectibles:
 + None
 ### Tutorial text:
-+ "Use the spacebar key to jump. _NEWLINE You can crouch with CTRL, _NEWLINE and jump-crouch the godly timing of these two."
++ "Use the spacebar key to jump. _NEWLINE You can crouch with CTRL, _NEWLINE You can crouch while in the air to slightly increase jump height."
 ### Notes:
 + Write notes here
 ### References:
@@ -45,6 +45,8 @@ Define _NEWLINE as < br >
 + None
 ### Tutorial text:
 + "You can airstrafe by holding a directional key while in-air and looking _NEWLINE in the desired direction"
++ "For example: while in the air, hold RIGHT MOVE and look to the right. Notice you gain speed while airstrafing."
++ "Now try: while in the air, hold LEFT MOVE and look to the left. Notice you gain more speed if you turn faster."
 ### Notes:
 + Write notes here
 ### References:
