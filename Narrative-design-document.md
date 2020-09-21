@@ -62,7 +62,7 @@ Define _NEWLINE as < br >
 ### Collectibles:
 + None
 ### Tutorial text:
-+ "You can even jump and airstrafe at the same time. _NEWLINE Do it by jumping in a direction then not letting go of the directional button."
++ "On this level we practice airstrafing on 180 degree turns"
 ### Notes:
 + Write notes here
 ### References:
@@ -78,7 +78,7 @@ Define _NEWLINE as < br >
 ### Collectibles:
 + None
 ### Tutorial text:
-+ "Now try to link jumps together and also use airstrafing."
++ "We put everything we've learned together. You must jump and airstrafe around the glass walls"
 ### Notes:
 + Write notes here
 ### References:
