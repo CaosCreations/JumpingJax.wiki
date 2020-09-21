@@ -52,15 +52,15 @@ Define _NEWLINE as < br >
 
 ## Hop4
 ### Premise:
-+ Tutorial level 3 (airstrafing)
++ Tutorial level 4 (airstrafing while jumping)
 ### Start:
-+ Street
++ Tunnel
 ### End:
 + Tunnel 
 ### Collectibles:
 + None
 ### Tutorial text:
-+ "You can airstrafe by holding a directional key while in-air and looking _NEWLINE in the desired direction"
++ "You can even jump and airstrafe at the same time. _NEWLINE Do it by jumping in a direction then not letting go of the directional button."
 ### Notes:
 + Write notes here
 ### References:
