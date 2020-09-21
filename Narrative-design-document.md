@@ -1,19 +1,55 @@
 # Narrative document for Jumping Jax. Written by Levente Biro and [add your name here]
 
+Define _NEWLINE as < br >
+
 ## Hop1
+### Premise:
++ Tutorial level
 ### Start:
-+ Write start location here
++ Apartment of player
 ### End:
-+ Write end location here
++ Apartment of player
 ### Collectibles:
-+ Write collectibles here
++ 1x Dogbone
+### Tutorial text:
++ "- Grab the collectible _NEWLINE- Walk to the checkpoint"
 ### Notes:
 + Write notes here
 ### References:
 + Drop links of reference images here
 
 ## Hop2
+### Premise:
++ Tutorial level 2 (Introduction to bunnyhopping)
+### Start:
++ Apartment of player
+### End:
++ Street 
+### Collectibles:
++ None
+### Tutorial text:
++ "Use the spacebar key to jump. _NEWLINE You can crouch with CTRL, _NEWLINE and jump-crouch the godly timing of these two."
+### Notes:
++ Write notes here
+### References:
++ Drop links of reference images here
+
 ## Hop3
+### Premise:
++ Tutorial level 3 (airstrafing)
+### Start:
++ Street
+### End:
++ Tunnel 
+### Collectibles:
++ None
+### Tutorial text:
++ "You can airstrafe by holding a directional key while in-air"
+### Notes:
++ Write notes here
+### References:
++ Drop links of reference images here
+
 ## Hop4
 ## Hop5
 ## Hop6
