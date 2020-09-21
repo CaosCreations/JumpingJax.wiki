@@ -44,13 +44,28 @@ Define _NEWLINE as < br >
 ### Collectibles:
 + None
 ### Tutorial text:
-+ "You can airstrafe by holding a directional key while in-air"
++ "You can airstrafe by holding a directional key while in-air and looking _NEWLINE in the desired direction"
 ### Notes:
 + Write notes here
 ### References:
 + Drop links of reference images here
 
 ## Hop4
+### Premise:
++ Tutorial level 3 (airstrafing)
+### Start:
++ Street
+### End:
++ Tunnel 
+### Collectibles:
++ None
+### Tutorial text:
++ "You can airstrafe by holding a directional key while in-air and looking _NEWLINE in the desired direction"
+### Notes:
++ Write notes here
+### References:
++ Drop links of reference images here
+
 ## Hop5
 ## Hop6
 ## Hop7
