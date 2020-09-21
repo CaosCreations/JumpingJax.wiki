@@ -67,6 +67,21 @@ Define _NEWLINE as < br >
 + Drop links of reference images here
 
 ## Hop5
+### Premise:
++ Tutorial level 5 (Linking jumps together)
+### Start:
++ Tunnel
+### End:
++ Tunnel-opening 
+### Collectibles:
++ None
+### Tutorial text:
++ "Now try to link jumps together and also use airstrafing."
+### Notes:
++ Write notes here
+### References:
++ Drop links of reference images here
+
 ## Hop6
 ## Hop7
 ## Hop8
