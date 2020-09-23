@@ -102,6 +102,21 @@ Define _NEWLINE as < br >
 + Drop links of reference images here
 
 ## Hop7
+### Premise:
++ Here the player will drop drown into a construction hole under the metro tunnel.
+### Start:
++ Metro-tunnel
+### End:
++ Construction site below metro-tunnel 
+### Collectibles:
++ None
+### Tutorial text:
++ "Make sure you don't hit anything!"
+### Notes:
++ LEVENTE: WATCH FOR CONTINUITY!!!!!!!!
+### References:
++ Drop links of reference images here
+
 ## Hop8
 ## Hop9
 ## Hop10
