@@ -118,7 +118,37 @@ Define _NEWLINE as < br >
 + Drop links of reference images here
 
 ## Hop8
+### Premise:
++ Here the player will complete their first, fully fledged level.
+### Start:
++ Construction site below metro-tunnel
+### End:
++ Construction site below metro-tunnel 
+### Collectibles:
++ None
+### Tutorial text:
++ "Use the learned techniques to find Jax!"
+### Notes:
++ 
+### References:
++ Drop links of reference images here
+
 ## Hop9
+### Premise:
++ Here the player will have to build up speed to jump across a long digged hole to find Jax.
+### Start:
++ Construction site below metro-tunnel
+### End:
++ Construction site below metro-tunnel 
+### Collectibles:
++ None
+### Tutorial text:
++ "Build up speed an jump across!"
+### Notes:
++ 
+### References:
++ Drop links of reference images here
+
 ## Hop10
 ## Hop11
 ## Hop12
