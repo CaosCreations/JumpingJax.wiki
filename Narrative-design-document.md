@@ -150,6 +150,21 @@ Define _NEWLINE as < br >
 + Drop links of reference images here
 
 ## Hop10
+### Premise:
++ The player will have to use all of his knowledge to complete the level.
+### Start:
++ Construction site below metro-tunnel
+### End:
++ Construction site below metro-tunnel 
+### Collectibles:
++ None
+### Tutorial text:
++ None
+### Notes:
++ LEVENTE: I'll rework this level once we're finished narrative-wise.
+### References:
++ Drop links of reference images here
+
 ## Hop11
 ## Hop12
 ## Hop13
