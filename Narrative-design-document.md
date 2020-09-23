@@ -28,7 +28,7 @@ Define _NEWLINE as < br >
 ### Collectibles:
 + None
 ### Tutorial text:
-+ "Use the spacebar key to jump. _NEWLINE You can crouch with CTRL, _NEWLINE You can crouch while in the air to slightly increase jump height."
++ "Use the spacebar key to jump. _NEWLINE You can crouch with CTRL. _NEWLINE You can crouch while in the air to slightly increase jump height."
 ### Notes:
 + Write notes here
 ### References:
@@ -48,6 +48,7 @@ Define _NEWLINE as < br >
 + "For example: while in the air, hold RIGHT MOVE and look to the right. Notice you gain speed while airstrafing."
 + "Now try: while in the air, hold LEFT MOVE and look to the left. Notice you gain more speed if you turn faster."
 ### Notes:
++ Levente: EXTEND THIS LEVEL BY AT LEAST 3 FLOORS!!!!
 + Write notes here
 ### References:
 + Drop links of reference images here
@@ -85,6 +86,21 @@ Define _NEWLINE as < br >
 + Drop links of reference images here
 
 ## Hop6
+### Premise:
++ Tutorial level 6 (Linking airstrafing and bhopping together)
+### Start:
++ Street
+### End:
++ Metro-tunnel 
+### Collectibles:
++ None
+### Tutorial text:
++ "Here you have to use timed bunnyhopping and airstrafing to finish the level, but be warned! _NEWLINE Some platforms are really deceptive!"
+### Notes:
++ Write notes here
+### References:
++ Drop links of reference images here
+
 ## Hop7
 ## Hop8
 ## Hop9
