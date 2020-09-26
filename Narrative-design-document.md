@@ -184,20 +184,19 @@ Define _NEWLINE as < br >
 
 ## Hop12
 ### Premise:
-+ The player will need.
++ The player exits the construction site, then arrives at a service station. From here the player needs to bunnyhop to the nearest terminal, then the player needs to cross that terminal to it's opposite side, and then finally the player can head for the surface.
 ### Start:
-+ Construction site below metro-tunnel
++ Metro-tunnel service station
 ### End:
-+ Metro-tunnel
++ Surface
 ### Collectibles:
 + None
 ### Tutorial text:
 + None
 ### Notes:
-+ LEVENTE: This level also needs complete rework.
++ LEVENTE: This level is basically non-existent -> design from the ground up.
 ### References:
-+ ![](https://github.com/CaosCreations/JumpingJax/blob/level-design/notes/hop11.png)
-+ ![](https://github.com/CaosCreations/JumpingJax/blob/level-design/notes/hop11-2.png)
++ None.
 
 ## Hop13
 ## Hop14
