@@ -163,9 +163,25 @@ Define _NEWLINE as < br >
 ### Notes:
 + LEVENTE: I'll rework this level once we're finished narrative-wise.
 ### References:
-+ Drop links of reference images here
++ ![](https://github.com/CaosCreations/JumpingJax/blob/level-design/notes/HOP10.JPG)
 
 ## Hop11
+### Premise:
++ The player will exit the construction area and head to the normal metro area with 3 different sections of bunnyhopping and parkouring.
+### Start:
++ Construction site below metro-tunnel
+### End:
++ Metro-tunnel
+### Collectibles:
++ None
+### Tutorial text:
++ None
+### Notes:
++ LEVENTE: This level also needs complete rework.
+### References:
++ ![](https://github.com/CaosCreations/JumpingJax/blob/level-design/notes/hop11.png)
++ ![](https://github.com/CaosCreations/JumpingJax/blob/level-design/notes/hop11-2.png)
+
 ## Hop12
 ## Hop13
 ## Hop14
