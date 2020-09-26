@@ -183,6 +183,22 @@ Define _NEWLINE as < br >
 + ![](https://github.com/CaosCreations/JumpingJax/blob/level-design/notes/hop11-2.png)
 
 ## Hop12
+### Premise:
++ The player will need.
+### Start:
++ Construction site below metro-tunnel
+### End:
++ Metro-tunnel
+### Collectibles:
++ None
+### Tutorial text:
++ None
+### Notes:
++ LEVENTE: This level also needs complete rework.
+### References:
++ ![](https://github.com/CaosCreations/JumpingJax/blob/level-design/notes/hop11.png)
++ ![](https://github.com/CaosCreations/JumpingJax/blob/level-design/notes/hop11-2.png)
+
 ## Hop13
 ## Hop14
 ## Hop15
