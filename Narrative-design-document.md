@@ -14,7 +14,7 @@ Define _NEWLINE as < br >
 ### Tutorial text:
 + "- Grab the collectible _NEWLINE- Walk to the checkpoint"
 ### Notes:
-+ Write notes here
++ Highrise, interior has posters, cables, embedded TV. Balcony marks "end" of level
 ### References:
 + Drop links of reference images here
 
@@ -30,7 +30,7 @@ Define _NEWLINE as < br >
 ### Tutorial text:
 + "Use the spacebar key to jump. _NEWLINE You can crouch with CTRL. _NEWLINE You can crouch while in the air to slightly increase jump height."
 ### Notes:
-+ Write notes here
++ Jump off balcony?
 ### References:
 + Drop links of reference images here
 
@@ -49,7 +49,7 @@ Define _NEWLINE as < br >
 + "Now try: while in the air, hold LEFT MOVE and look to the left. Notice you gain more speed if you turn faster."
 ### Notes:
 + Levente: EXTEND THIS LEVEL BY AT LEAST 3 FLOORS!!!!
-+ Write notes here
++ Streams of flying cars as obstacles/killzones. Neon signs?
 ### References:
 + Drop links of reference images here
 
@@ -81,7 +81,7 @@ Define _NEWLINE as < br >
 ### Tutorial text:
 + "We put everything we've learned together. You must jump and airstrafe around the glass walls"
 ### Notes:
-+ Write notes here
++ Jump around big pipes?
 ### References:
 + Drop links of reference images here
 
@@ -129,7 +129,7 @@ Define _NEWLINE as < br >
 ### Tutorial text:
 + "Use the learned techniques to find Jax!"
 ### Notes:
-+ 
++ 3D printer building bots?
 ### References:
 + Drop links of reference images here
 
@@ -162,6 +162,7 @@ Define _NEWLINE as < br >
 + None
 ### Notes:
 + LEVENTE: I'll rework this level once we're finished narrative-wise.
++ Austin: Have the player keep hopping around several corners. Keep generator more corners until they've reached a high enough speed to cross the gap, then generate the end of the level?
 ### References:
 + ![](https://github.com/CaosCreations/JumpingJax/blob/level-design/notes/HOP10.JPG)
 
