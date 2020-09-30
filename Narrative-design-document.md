@@ -200,6 +200,9 @@ Define _NEWLINE as < br >
 + None.
 
 ## Hop13
+###Start: 
++ Ground floor of city
+###End: 
 ## Hop14
 ## Hop15
 ## Hop16
