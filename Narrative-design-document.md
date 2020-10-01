@@ -145,7 +145,7 @@ Define _NEWLINE as < br >
 ### Tutorial text:
 + "Build up speed an jump across!"
 ### Notes:
-+ 
++ Austin: Have the player keep hopping around several corners. Keep generator more corners until they've reached a high enough speed to cross the gap, then generate the end of the level?
 ### References:
 + Drop links of reference images here
 
@@ -162,7 +162,6 @@ Define _NEWLINE as < br >
 + None
 ### Notes:
 + LEVENTE: I'll rework this level once we're finished narrative-wise.
-+ Austin: Have the player keep hopping around several corners. Keep generator more corners until they've reached a high enough speed to cross the gap, then generate the end of the level?
 ### References:
 + ![](https://github.com/CaosCreations/JumpingJax/blob/level-design/notes/HOP10.JPG)
 
