@@ -104,6 +104,7 @@ Define _NEWLINE as < br >
 + "Here you have to use timed bunnyhopping and airstrafing to finish the level, but be warned! _NEWLINE Some platforms are really deceptive!"
 ### Notes:
 + Write notes here
++ Teaches the player how to gain speed on downward slopes 
 ### References:
 + Drop links of reference images here
 
