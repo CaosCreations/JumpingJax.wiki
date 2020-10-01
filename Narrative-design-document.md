@@ -206,18 +206,26 @@ Define _NEWLINE as < br >
 + None.
 
 ## Hop13
-###Start: 
+### Premise:
+complex bhop onto a short building, boost pad up to a balcony on a nearby building. Then hop up the side of this taller building.
+### Start: 
 + Ground floor of city
-###End: 
+### End: 
++ On top of a 5 story building
+### Notes:
+
 ## Hop14
+### Premise:
+Jumping across buildings, using boost pads and maintaining momentum
+### Start: 
++ 5 story building
+### End: 
++ 10 story building that is several buildings away
+
 ## Hop15
-## Hop16
-## Hop17
-## Hop18
-## Hop19
-## Hop20
-## Hop21
-## Hop22
-## Hop23
-## Hop24
-## Hop25
+### Premise:
+Just a taste of portals. You teleport from the top of a 10 story building, to the top of the highest building in the city
+### Start: 
++ top of a 10 story building
+### End: 
++ highest skyscraper in the city, overlooking the city
