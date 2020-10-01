@@ -81,14 +81,13 @@ Define _NEWLINE as < br >
 ### Start:
 + Tunnel
 ### End:
-+ Tunnel-opening 
++ Metro-opening 
 ### Collectibles:
 + None
 ### Tutorial text:
 + "We put everything we've learned together. You must jump and airstrafe around the glass walls"
 ### Notes:
 + Jump around big pipes?
-+ Ascending 
 ### References:
 + Drop links of reference images here
 
@@ -96,7 +95,7 @@ Define _NEWLINE as < br >
 ### Premise:
 + Tutorial level 6 (Linking airstrafing and bhopping together)
 ### Start:
-+ Street
++ Metro-opening
 ### End:
 + Metro-tunnel 
 ### Collectibles:
