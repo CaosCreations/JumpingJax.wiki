@@ -31,6 +31,8 @@ Define _NEWLINE as < br >
 + "Use the spacebar key to jump. _NEWLINE You can crouch with CTRL. _NEWLINE You can crouch while in the air to slightly increase jump height."
 ### Notes:
 + Jump off balcony?
++ jumping in the middle of the street towards the tunnel
+
 ### References:
 + Drop links of reference images here
 
