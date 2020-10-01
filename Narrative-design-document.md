@@ -70,7 +70,7 @@ Define _NEWLINE as < br >
 ### Tutorial text:
 + "On this level we practice airstrafing on 180 degree turns"
 ### Notes:
-+ Write notes here
++ For some reason theres a flea market area here? (look up korean sub shops)
 ### References:
 + Drop links of reference images here
 
