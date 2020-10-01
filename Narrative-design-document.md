@@ -22,9 +22,9 @@ Define _NEWLINE as < br >
 ### Premise:
 + Tutorial level 2 (Introduction to bunnyhopping)
 ### Start:
-+ Apartment of player
++ In front of Apartment of player
 ### End:
-+ Street 
++ Street in front of the tunnel
 ### Collectibles:
 + None
 ### Tutorial text:
@@ -47,9 +47,12 @@ Define _NEWLINE as < br >
 + "You can airstrafe by holding a directional key while in-air and looking _NEWLINE in the desired direction"
 + "For example: while in the air, hold RIGHT MOVE and look to the right. Notice you gain speed while airstrafing."
 + "Now try: while in the air, hold LEFT MOVE and look to the left. Notice you gain more speed if you turn faster."
+
 ### Notes:
 + Levente: EXTEND THIS LEVEL BY AT LEAST 3 FLOORS!!!!
 + Streams of flying cars as obstacles/killzones. Neon signs?
++ Giant glowing tube in the middle of a spiral staircase-ish thing
+
 ### References:
 + Drop links of reference images here
 
