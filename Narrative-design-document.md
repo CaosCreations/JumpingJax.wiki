@@ -71,6 +71,7 @@ Define _NEWLINE as < br >
 + "On this level we practice airstrafing on 180 degree turns"
 ### Notes:
 + For some reason theres a flea market area here? (look up korean sub shops)
++ levente be big dumb, must descend
 ### References:
 + Drop links of reference images here
 
@@ -87,6 +88,7 @@ Define _NEWLINE as < br >
 + "We put everything we've learned together. You must jump and airstrafe around the glass walls"
 ### Notes:
 + Jump around big pipes?
++ Ascending 
 ### References:
 + Drop links of reference images here
 
