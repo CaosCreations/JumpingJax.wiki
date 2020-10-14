@@ -1,6 +1,15 @@
-# Narrative document for Jumping Jax. Written by Levente Biro and [add your name here]
+# Narrative document for Jumping Jax. Written by Levente Biro and Sabien Jarmin.
 
-Define _NEWLINE as < br >
++ Define _NEWLINE as < br >
++ Define _CHARNAME as **INSERT PLAYER CHAR NAME HERE**
+
+## Main Menu > New game
+### 3 paragraph text reads:
++ Your name is _CHARNAME. On this sunny day you decide to play hide and seek with your playful dog, Jax. 
++ However, you lose track of him one turn, as you only see him running away at the next corner.
++ You must track down and catch Jax on each level. Beware of the collectible bones!
+
+
 
 ## Hop1
 ### Premise:
