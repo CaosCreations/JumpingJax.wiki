@@ -1,4 +1,4 @@
-# Narrative document for Jumping Jax. Written by Levente Biro and Sabien Jarmin.
+# Narrative document for Jumping Jax. Written by Levente Biro, Sabien Jarmin and Austin.
 
 + Define _NEWLINE as < br >
 + Define _CHARNAME as **INSERT PLAYER CHAR NAME HERE**
