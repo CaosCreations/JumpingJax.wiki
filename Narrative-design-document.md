@@ -7,7 +7,7 @@
 ### 3 paragraph text reads:
 + Your cyborg corgi, Jax, loves to play hide and seek!
 + Unfortunately, he gets a little bit _too_ excited, and is now zipping across the city. 
-+ Find Jax and try to bring him home! 
++ Find Jax and bring him home! 
 
 
 
