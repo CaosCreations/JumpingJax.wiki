@@ -5,9 +5,9 @@
 
 ## Main Menu > New game
 ### 3 paragraph text reads:
-+ Your name is _CHARNAME. On this sunny day you decide to play hide and seek with your playful dog, Jax. 
-+ However, you lose track of him one turn, as you only see him running away at the next corner.
-+ You must track down and catch Jax on each level. Beware of the collectible bones!
++ Your cyborg corgi, Jax, loves to play hide and seek!
++ Unfortunately, he gets a little bit _too_ excited, and is now zipping across the city. 
++ Find Jax and try to bring him home! 
 
 
 
