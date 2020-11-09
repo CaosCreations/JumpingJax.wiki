@@ -5,6 +5,7 @@
 - know that you can crouch
 - What collectibles are
 - They should have a taste of what they are gonna get to do (climb skyscrapers)
+- There should be a fully animated example of the corgi walking the player through the level
 
 
 # How should we achieve this?
