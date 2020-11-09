@@ -8,4 +8,7 @@ What collectibles are
 
 # How should we achieve this?
 
-i'm thinking that we should have a place thats 2 max jump heights up and and a collectible is at that spot. 
+i'm thinking that there should be a long rectangle blocking the player from progressing unless they jump over it. 
+there should then be a small crawl space and the collectible could be in the middle of the crawl space.
+
+![](https://drive.google.com/file/d/1XBjZhD1QNvZkIP0_5u_i_IlfwaH79OKf/view?usp=sharing)
