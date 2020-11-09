@@ -10,4 +10,4 @@ What collectibles are
 
 i'm thinking that there should be a long rectangle blocking the player from progressing unless they jump over it. 
 there should then be a small crawl space and the collectible could be in the middle of the crawl space.
-![](https://drive.google.com/drive/u/0/folders/11_3h868zSlUzkT7hCXPb261_reG5GiqW)
+
